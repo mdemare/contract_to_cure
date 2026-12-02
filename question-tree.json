@@ -1,0 +1,135 @@
+{
+  "name": "Contract to Cure",
+  "children": [
+    {
+      "name": "Project and architecture",
+      "children": [
+        {
+          "name": "Game overview, Pandemic differences, and terminology",
+          "questions": [
+            "Q44-cc",
+            "Q3-cc",
+            "Q5-cc"
+          ]
+        },
+        {
+          "name": "Repository layout, module responsibilities, and documentation",
+          "questions": [
+            "Q1-cc",
+            "Q6-cc",
+            "Q7-cc"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gameplay",
+      "children": [
+        {
+          "name": "Game setup, turn phases, and card play",
+          "questions": [
+            "Q19-cc",
+            "Q20-cc",
+            "Q21-cc",
+            "Q29-cc"
+          ]
+        },
+        {
+          "name": "Movement, specialist abilities, and cooperative actions",
+          "questions": [
+            "Q22-cc",
+            "Q23-cc",
+            "Q24-cc",
+            "Q25-cc"
+          ]
+        },
+        {
+          "name": "Disease control, infection decks, and end conditions",
+          "questions": [
+            "Q26-cc",
+            "Q28-cc",
+            "Q27-cc",
+            "Q30-cc"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Application behavior",
+      "children": [
+        {
+          "name": "Authentication, shared sessions, and HTTP endpoints",
+          "questions": [
+            "Q17-cc",
+            "Q18-cc",
+            "Q45-cc",
+            "Q16-cc"
+          ]
+        },
+        {
+          "name": "Action requests, rule enforcement, and browser synchronization",
+          "questions": [
+            "Q10-cc",
+            "Q11-cc",
+            "Q15-cc"
+          ]
+        },
+        {
+          "name": "Game state, Redis persistence, and recovery",
+          "questions": [
+            "Q12-cc",
+            "Q14-cc",
+            "Q13-cc",
+            "Q42-cc"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Browser interface",
+      "children": [
+        {
+          "name": "Map rendering, city connections, and markers",
+          "questions": [
+            "Q4-cc",
+            "Q31-cc",
+            "Q32-cc"
+          ]
+        },
+        {
+          "name": "Frontend conventions, interaction, animation, and accessibility",
+          "questions": [
+            "Q2-cc",
+            "Q33-cc",
+            "Q34-cc",
+            "Q35-cc"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Development and operations",
+      "children": [
+        {
+          "name": "Local setup, environment configuration, and deployment",
+          "questions": [
+            "Q8-cc",
+            "Q9-cc",
+            "Q39-cc"
+          ]
+        },
+        {
+          "name": "Rule changes, regression testing, and bug investigation",
+          "questions": [
+            "Q36-cc",
+            "Q37-cc",
+            "Q38-cc",
+            "Q43-cc",
+            "Q41-cc",
+            "Q40-cc"
+          ]
+        }
+      ]
+    }
+  ]
+}
